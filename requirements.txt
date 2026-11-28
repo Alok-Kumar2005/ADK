@@ -1,3 +1,5 @@
 google-adk
 litellm
 google-adk[mcp]
+streamlit
+google-adk[db]
