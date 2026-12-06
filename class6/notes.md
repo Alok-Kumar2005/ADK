@@ -37,3 +37,9 @@ invocation_id   which turns it belongs to
 it does all the work needed to produce an answer, and records every step in that session.
 
 ![Agent Image](runner.png)
+
+
+- A Session = one chat thread.
+- Events = individual messages/actions inside that chat.
+- SessionService = the storage manager that saves and retrieves chats.
+- Runner = the worker that handles each new message and generates responses.
